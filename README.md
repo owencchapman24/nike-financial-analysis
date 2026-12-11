@@ -22,6 +22,9 @@ project's three approved operating scenarios produce illustrative values of $30.
 (Bear), $47.81 (Base), and $59.55 (Bull) per diluted-proxy share; all are highly
 dependent on terminal value.
 
+**Built with:** Python (pandas, openpyxl, matplotlib), Jupyter notebooks, and a
+formula-driven Excel workbook.
+
 **Start here:** [Download the Excel valuation model](model/nike_valuation_model.xlsx)
 · [Read the project walkthrough](docs/project_walkthrough.md)
 · [Open the historical notebook](notebooks/01_historical_analysis.ipynb)
